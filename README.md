@@ -16,8 +16,8 @@ Working from client briefs taught me to ask questions early, explain my decision
 
 ## Selected projects
 
-- **[Aspect HouseFunds](https://github.com/Rotricoo/Aspect-HouseFunds)** · React, TypeScript, Tauri and SQLite. A household finance app that shows how shared expenses are split and why. [Try the browser demo](https://rotricoo.github.io/Aspect-HouseFunds/)
 - **[BiteCheck](https://github.com/Rotricoo/Bite-Check-Brisbane)** · React, PHP and MySQL. A Brisbane food review app I co-built at VU, with filters and an admin panel for managing reviews.
+- **[Aspect HouseFunds](https://github.com/Rotricoo/Aspect-HouseFunds)** · React, TypeScript, Tauri and SQLite. A household finance app that shows how shared expenses are split and why. [Try the browser demo](https://rotricoo.github.io/Aspect-HouseFunds/)
 - **[CreativeWeb](https://github.com/Rotricoo/CreativeWeb)** · JavaScript, SCSS and BEM. A responsive agency website with mobile-first layouts and modular styles. [View the live site](https://rotricoo.github.io/CreativeWeb/)
 - **[Clinic Management System](https://github.com/Rotricoo/ClinicManagementSystem)** · Python and Tkinter. A clinic management app with a dashboard, report exports and automated tests.
 
